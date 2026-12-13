@@ -19,5 +19,4 @@ My independent software practice delivering lightweight websites, custom operati
 
 ---
 
-### Core Stack
-`Java` · `Spring Boot (WebFlux)` · `JavaScript / TypeScript` · `REST APIs` · `LangChain4j` · `Docker` · `GitHub Actions` · `AWS EC2` · `Linux / Nginx`
+More coming soon...
